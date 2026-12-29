@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yazeedayesh.github.io/rouh-care/sitemap.xml
